@@ -23,4 +23,4 @@ def sign_up(e):
         team = teams[team_index]
         output.innerHTML = f"Congratulations! Your team: <strong>{team}</strong>" 
     # For example, 7-Emerald would be 7+1 = 8 % 4 = 0
-    # This would result into 7-Emerald being placed into Blue Bears.
+    # This would result into 7-Emerald being placed into Blue Bears (as Blue Bears is index 0).
